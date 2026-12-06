@@ -1,14 +1,14 @@
 #include "Bios.h"
 #include "imports.h"
 
-#ifdef DS203
+#if defined(DS203) || defined(DS203HD)
 extern uint32_t gKeyMask;
 #endif
 
 namespace BIOS {
   namespace KEY {
 
-#ifdef DS203
+#if defined(DS203) || defined(DS203HD)
     class CKeyProcessor
     {
     	char keys{0};
@@ -65,7 +65,7 @@ namespace BIOS {
 
     EKey GetKey() 
     {
-#ifdef DS203
+#if defined(DS203) || defined(DS203HD)
       char lastChar = 0;
       if (gKeyMask & KeyUp)
         lastChar = '>';

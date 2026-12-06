@@ -31,7 +31,7 @@ int main()
 #ifdef DS213
   while (BIOS::KEY::GetKey() == BIOS::KEY::F4)
 #endif
-#ifdef DS203
+#if defined(DS203) || defined(DS203HD)
   while (BIOS::KEY::GetKey() == BIOS::KEY::F4)
 #endif
   {

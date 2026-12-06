@@ -1,5 +1,12 @@
+// Number of samples kept in RAM (override with -DSAMPLER_SAMPLES=n if an
+// app layout has less RAM available)
+#ifndef SAMPLER_SAMPLES
+#define SAMPLER_SAMPLES BIOS::ADC::NumSamples
+#endif
+
 namespace Sampler
 {
+	const int Samples = SAMPLER_SAMPLES;
 	void Copy();
 	BIOS::ADC::TSample::SampleType& GetAt(int);
 }
