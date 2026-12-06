@@ -73,7 +73,7 @@ extern struct exception *innermost_exception;
 	(e).mask = (type_mask); \
 	(e).outer = innermost_exception; \
 	innermost_exception = &e; \
-	if (setjmp((int*)innermost_exception->jmpbuf) == 0) \
+	if (setjmp(*(jmp_buf*)&innermost_exception->jmpbuf) == 0) \
 		for (;innermost_exception == &(e); innermost_exception = (e).outer)
 #else
 #define TRY_CATCH(e, type_mask) \

@@ -1,4 +1,5 @@
 #include <library.h>
+#include <newlib_stubs.h>
 #include <math.h>
 
 #include <stdint.h>

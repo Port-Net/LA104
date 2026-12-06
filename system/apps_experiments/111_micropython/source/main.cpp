@@ -1,4 +1,5 @@
 #include <library.h>
+#include <newlib_stubs.h>
 
 #include "../../os_host/source/framework/BufferedIo.h"
 uint8_t gFatSharedBuffer[BIOS::FAT::SharedBufferSize];

@@ -1,4 +1,5 @@
 #include <library.h>
+#include <newlib_stubs.h>
 
 extern "C" {
 #include "py/gc.h"

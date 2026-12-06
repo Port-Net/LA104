@@ -1,4 +1,5 @@
 #include <library.h>
+#include <newlib_stubs.h>
 extern "C" {
 #include "blackmagic/gdb_main.h"
 #include "blackmagic/gdb_packet.h"

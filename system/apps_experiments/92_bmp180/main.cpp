@@ -1,4 +1,5 @@
 #include <library.h>
+#include <newlib_stubs.h>
 #include "../../os_host/source/framework/Console.h"
 //#include "Adafruit_BMP085.h"
 #include "Adafruit_BMP085.cpp"

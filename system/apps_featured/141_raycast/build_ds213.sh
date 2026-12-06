@@ -4,7 +4,13 @@ set -e
 mkdir -p build
 cd build
 
-python3 ../tools/gen_assets.py ../source/assets.h
+# regenerate the textures if numpy is available, otherwise use the
+# source/assets.h from the repository
+if python3 -c "import numpy" 2>/dev/null; then
+  python3 ../tools/gen_assets.py ../source/assets.h
+else
+  echo "numpy not found, using source/assets.h from the repository"
+fi
 
 arm-none-eabi-g++ -Wall -O2 -Werror -fno-common -mcpu=cortex-m3 -mthumb -msoft-float -fno-exceptions -fno-rtti -fno-threadsafe-statics -Wno-psabi -DDS213 -MD -D _ARM -c ../source/main.cpp ../source/game.cpp -I../../../os_library/include/
 arm-none-eabi-gcc -fPIC -mcpu=cortex-m3 -mthumb -o output.elf -nostartfiles -T ../source/app_ds213.lds ./main.o ./game.o -lbios_ds213 -L../../../os_library/build
