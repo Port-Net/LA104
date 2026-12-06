@@ -1,7 +1,7 @@
 MEMORY
 {
   null (rwx): ORIGIN = 0x00001000, LENGTH = 4K
-  rom (rx) : ORIGIN = 0x08014000, LENGTH = 39K /* DS203HD: firmware ends below 0x08014000 */
+  rom (rx) : ORIGIN = 0x08014000, LENGTH = 64K /* DS203HD: firmware ends below 0x08014000 */
   ram (rwx) : ORIGIN = 0x20005000, LENGTH = 28K
 }
 

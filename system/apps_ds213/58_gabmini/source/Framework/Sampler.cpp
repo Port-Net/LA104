@@ -4,6 +4,7 @@
 namespace Sampler
 {
 	BIOS::ADC::TSample::SampleType memory[Samples];
+	uint32_t CopyCount = 0;
 	
 	void Copy()
 	{

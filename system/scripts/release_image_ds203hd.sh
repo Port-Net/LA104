@@ -20,6 +20,9 @@ mkdir $TO
   cp $FROM/58gminhd.elf $TO/miniosc.elf
   cp $FROM/60gagen0.elf $TO/minigen.elf
   cp $FROM/99cube03.elf $TO/demo3d.elf
+  # command pipe for host control over USB disk (os_host/python/ds203pipe.py)
+  printf 'PIPE 0 none\n' > $TO/pipe.sys
+  truncate -s 4096 $TO/pipe.sys
   # official fw not ported yet!        	
 )
 

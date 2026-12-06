@@ -40,6 +40,7 @@ arm-none-eabi-g++ -Wall -Os -Werror -fno-common -mcpu=cortex-m3 -mthumb -msoft-f
   -D __GITREVISION__=\"$GITREVISION\" \
   -D DISABLE_USB \
   -D DISABLE_GPIO \
+  -D ENABLE_PIPE \
   -D USE_STDPERIPH_DRIVER \
   -D STM32F10X_HD \
   -D $TARGET \

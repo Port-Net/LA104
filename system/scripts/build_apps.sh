@@ -73,6 +73,8 @@ for d in ../apps_usb/*/ ; do
 done
 
 for d in ../apps_ds213/*/ ; do
+    # common: code shared by the apps (USB remote control), not an app
+    [ "$d" == "../apps_ds213/common/" ] && continue
     buildApp "$d"
 done
 

@@ -7,6 +7,7 @@
 namespace Sampler
 {
 	const int Samples = SAMPLER_SAMPLES;
+	extern uint32_t CopyCount;     // number of complete captures, for remote control
 	void Copy();
 	BIOS::ADC::TSample::SampleType& GetAt(int);
 }
